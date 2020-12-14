@@ -1,4 +1,4 @@
-Version 1.0
+[Version 1.0](https://github.com/Redrias/github-slideshow/wiki/Version-1.0)
 
 Version 1.13
 
